@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habit Streak Tracker</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-fire"></i> Habit Streak Tracker</h1>
+            <p class="subtitle">Build habits one day at a time</p>
+        </header>
+
+        <div class="stats-bar">
+            <div class="stat-box">
+                <span class="stat-label">Today's Date</span>
+                <span id="current-date" class="stat-value">Loading...</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-label">Active Streaks</span>
+                <span id="active-streaks" class="stat-value">0</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-label">Longest Streak</span>
+                <span id="longest-streak" class="stat-value">0</span>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="habits-section">
+                <div class="section-header">
+                    <h2>Your Habits</h2>
+                    <div class="add-habit-form">
+                        <input type="text" id="habit-input" placeholder="Add a new habit (e.g., Exercise)">
+                        <button id="add-habit-btn"><i class="fas fa-plus"></i> Add</button>
+                    </div>
+                </div>
+
+                <div id="habits-container">
+                    <!-- Habits will be added here dynamically -->
+                </div>
+            </div>
+
+            <div class="calendar-section">
+                <h2>30-Day History</h2>
+                <div id="calendar">
+                    <!-- Calendar days will be generated here -->
+                </div>
+                <div class="legend">
+                    <div class="legend-item">
+                        <span class="legend-box missed"></span> Missed Day
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-box completed"></span> Completed
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-box today"></span> Today
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Mark your habits daily to build lasting routines! <i class="fas fa-heart"></i></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
